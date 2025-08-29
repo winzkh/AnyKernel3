@@ -6,7 +6,7 @@
 # global properties
 # shellcheck disable=SC2289
 properties() { '
-kernel.string=Oplus Kernel 6.1.115-android14 for Android 15(ColorOS/Realme) mt6989 devices(included D9300/D9300++/D9400e Soc)
+kernel.string=Oplus Kernel 6.1.x-android14 for Android 15(ColorOS/Realme) mt6989 devices(included D9300/D9300++/D9400e Soc)
 do.devicecheck=0
 do.modules=0
 do.systemless=0
